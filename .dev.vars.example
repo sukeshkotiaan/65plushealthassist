@@ -1,0 +1,24 @@
+# Local development — copy to .dev.vars (never commit .dev.vars)
+NEXTJS_ENV=development
+
+# MongoDB Atlas connection string (required for lead capture)
+MONGODB_URI=mongodb+srv://user:password@cluster.mongodb.net/medicare-leads
+
+# Admin dashboard API key
+ADMIN_API_KEY=change-me-to-a-secure-random-string
+
+# Site
+NEXT_PUBLIC_SITE_URL=https://65plushealthassist.com
+NEXT_PUBLIC_PHONE_NUMBER=18583638275
+NEXT_PUBLIC_PHONE_DISPLAY=1-858-363-8275
+
+# Analytics (optional)
+NEXT_PUBLIC_GTM_ID=
+NEXT_PUBLIC_GA_ID=
+NEXT_PUBLIC_META_PIXEL_ID=
+
+# Lead routing (optional)
+BUYER_API_URL=
+BUYER_API_KEY=
+RINGBA_API_URL=
+RINGBA_API_KEY=
